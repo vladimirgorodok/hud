@@ -1,0 +1,6 @@
+<resources>
+    <color name="hud_background">#000000</color>
+    <color name="hud_white">#FFFFFF</color>
+    <color name="hud_amber">#FFB300</color>
+    <color name="hud_green">#00FF99</color>
+</resources>

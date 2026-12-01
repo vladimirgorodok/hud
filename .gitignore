@@ -1,0 +1,20 @@
+# build outputs
+app/build/
+build/
+
+# APK binaries
+*.apk
+*.keystore
+
+# Gradle caches / wrapper-local
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# local.properties (sdk path — machine-specific)
+local.properties
